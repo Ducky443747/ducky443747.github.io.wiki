@@ -1,1 +1,1 @@
-If you want to report a bug, go to issues and create an issue with the bug label. The next time I work on this project, I will probably get back to you.
+If you want to report a bug, go to issues and create an issue with the bug label. The next time I work on this project (which is pretty often!), I will probably get back to you.
